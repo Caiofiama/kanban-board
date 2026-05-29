@@ -4,7 +4,7 @@ App de gerenciamento de tarefas estilo Trello/Linear com drag-and-drop,
 prioridades e persistência local.
 
 ## 🔗 Live Demo
-_Add your Vercel URL here after deployment_
+https://kanban-board-xi-pearl-65.vercel.app
 
 ## ✨ Features
 - Colunas customizáveis (adicionar, editar, deletar, reordenar)
